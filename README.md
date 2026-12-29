@@ -93,6 +93,8 @@ To watch your own pages, there is a [GitHub Action](https://github.com/nevueweb/
 - They do not say what a cookie is for, or whether a site does anything wrong. Some cookies keep a basket or stop fraud.
 - They are one day in one country. Elsewhere the same sites may behave in another way.
 - An outside domain is not always another company. Some companies use several domains.
+- A notice changes a lot. In a trial run that morning, with other timing, The Guardian showed us none and had set 219 cookies after 15 seconds.
+- The front page of ikea.com is not the shop. It is one page for the whole world, with a button to go shopping. We did not press it, so the 2 cookies are from before the shop.
 - Only cookies are counted, not other ways to keep something in a browser.
 
 Is one of the sites yours, and the number looks wrong? [Open an issue](https://github.com/nevueweb/cookies-before-you-click/issues) and we will count again.
