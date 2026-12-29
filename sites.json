@@ -1,0 +1,47 @@
+{
+  "news": [
+    "cnn.com",
+    "nytimes.com",
+    "washingtonpost.com",
+    "foxnews.com",
+    "bbc.com",
+    "theguardian.com",
+    "usatoday.com",
+    "nbcnews.com",
+    "cbsnews.com",
+    "forbes.com",
+    "reuters.com",
+    "apnews.com"
+  ],
+  "stores": [
+    "amazon.com",
+    "walmart.com",
+    "target.com",
+    "bestbuy.com",
+    "ebay.com",
+    "etsy.com",
+    "homedepot.com",
+    "costco.com",
+    "nike.com",
+    "ikea.com",
+    "macys.com",
+    "sephora.com"
+  ],
+  "software": [
+    "slack.com",
+    "notion.com",
+    "hubspot.com",
+    "shopify.com",
+    "mailchimp.com",
+    "stripe.com",
+    "zoom.com",
+    "salesforce.com",
+    "dropbox.com",
+    "asana.com",
+    "canva.com",
+    "figma.com"
+  ],
+  "nevue": [
+    "nevue.io"
+  ]
+}

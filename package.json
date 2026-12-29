@@ -1,0 +1,9 @@
+{
+  "name": "cookies-before-you-click",
+  "private": true,
+  "type": "module",
+  "description": "Counts the cookies that a front page sets in a clean browser before anybody clicks.",
+  "license": "MIT",
+  "scripts": { "count": "node count.mjs" },
+  "dependencies": { "playwright": "^1.65.1", "tldts": "^7.6.10" }
+}
