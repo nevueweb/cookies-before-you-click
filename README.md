@@ -8,6 +8,8 @@ How many cookies does a website set before you click anything? On December 29, 2
 
 The same table with more words: [nevue.io/research/cookies-before-you-click](https://nevue.io/research/cookies-before-you-click)
 
+![Bar chart of the cookies set by 31 front pages in 25 seconds, with no clicks, on December 29, 2026. AP News had 515, the site in the middle 59, Notion and IKEA 2.](chart.png)
+
 ## The table
 
 The smaller count of two visits, about an hour apart.
