@@ -94,3 +94,7 @@ Is one of the sites yours, and the number looks wrong? [Open an issue](https://g
 ## Licence
 
 The data is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it as you like, with a link to [the study](https://nevue.io/research/cookies-before-you-click). The code is [MIT](LICENSE).
+
+To cite it:
+
+> Nevue. (2026). *Cookies before you click: cookies set by the front pages of 31 well-known websites, December 29, 2026* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25765635
