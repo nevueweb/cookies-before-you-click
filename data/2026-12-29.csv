@@ -1,0 +1,38 @@
+site,name,group,cookies,cookies_of_the_site,cookies_of_other_domains,outside_domains_called,cookie_notice,cookies_visit_1,cookies_visit_2
+apnews.com,AP News,news,515,46,469,244,accept or reject,522,515
+cbsnews.com,CBS News,news,473,64,409,195,none seen,496,473
+usatoday.com,USA Today,news,457,22,435,187,none seen,457,468
+foxnews.com,Fox News,news,298,53,245,139,none seen,306,298
+washingtonpost.com,The Washington Post,news,240,56,184,114,none seen,257,240
+nbcnews.com,NBC News,news,222,55,167,108,none seen,222,273
+bbc.com,BBC,news,60,32,28,45,none seen,60,60
+cnn.com,CNN,news,16,15,1,13,covers the page,16,16
+theguardian.com,The Guardian,news,8,8,0,2,covers the page,8,8
+mailchimp.com,Mailchimp,software,111,53,58,66,notice,113,111
+zoom.com,Zoom,software,103,40,63,49,notice,103,103
+asana.com,Asana,software,82,50,32,54,none seen,82,83
+salesforce.com,Salesforce,software,68,32,36,33,none seen,68,68
+hubspot.com,HubSpot,software,60,25,35,41,accept or reject,60,60
+dropbox.com,Dropbox,software,54,27,27,33,accept or reject,54,54
+slack.com,Slack,software,52,15,37,28,none seen,52,54
+stripe.com,Stripe,software,39,3,36,27,none seen,39,39
+shopify.com,Shopify,software,25,15,10,11,none seen,25,26
+canva.com,Canva,software,24,15,9,14,none seen,24,24
+figma.com,Figma,software,9,4,5,6,notice,9,9
+notion.com,Notion,software,2,2,0,3,accept or reject,2,2
+sephora.com,Sephora,stores,126,105,21,50,none seen,126,126
+amazon.com,Amazon,stores,72,11,61,41,none seen,72,73
+nike.com,Nike,stores,65,40,25,30,none seen,65,65
+homedepot.com,Home Depot,stores,59,44,15,28,none seen,59,59
+bestbuy.com,Best Buy,stores,49,38,11,25,none seen,67,49
+ebay.com,eBay,stores,49,37,12,20,none seen,49,49
+target.com,Target,stores,47,43,4,23,none seen,47,47
+costco.com,Costco,stores,39,35,4,11,none seen,39,39
+walmart.com,Walmart,stores,35,33,2,5,none seen,35,36
+ikea.com,IKEA,stores,2,2,0,2,accept or reject,2,2
+nevue.io,Nevue (ours),ours,0,0,0,0,none seen,0,0
+nytimes.com,The New York Times,news,,,,,not counted: the site refused our browser,,
+forbes.com,Forbes,news,,,,,not counted: the site refused our browser,,
+reuters.com,Reuters,news,,,,,not counted: the site refused our browser,,
+etsy.com,Etsy,stores,,,,,not counted: the site refused our browser,,
+macys.com,Macy's,stores,,,,,not counted: blank on one visit and our program failed on the other,,
