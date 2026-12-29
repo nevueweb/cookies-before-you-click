@@ -1,0 +1,39 @@
+site,name,group,cookies,cookies_of_the_site,cookies_of_other_domains,outside_domains_called,cookie_notice,cookies_visit_1,cookies_visit_2
+metropoles.com,Metrópoles,news,707,28,679,252,shown,707,717
+terra.com.br,Terra,news,562,38,524,197,shown,562,627
+folha.uol.com.br,Folha,news,426,35,391,172,shown,426,470
+estadao.com.br,Estadão,news,418,36,382,169,shown,421,418
+exame.com,Exame,news,393,18,375,159,shown,474,393
+cnnbrasil.com.br,CNN Brasil,news,392,9,383,153,shown,464,392
+oglobo.globo.com,O Globo,news,297,40,257,127,shown,297,298
+ig.com.br,iG,news,257,21,236,109,none seen,257,439
+uol.com.br,UOL,news,168,37,131,90,shown,178,168
+g1.globo.com,g1,news,166,41,125,78,shown,166,173
+natura.com.br,Natura,stores,161,60,101,84,none seen,161,165
+netshoes.com.br,Netshoes,stores,155,64,91,88,none seen,155,173
+kabum.com.br,KaBuM!,stores,145,51,94,77,shown,145,160
+lojasrenner.com.br,Renner,stores,138,53,85,62,none seen,138,138
+r7.com,R7,news,124,16,108,74,shown,124,141
+boticario.com.br,O Boticário,stores,117,36,81,64,accept or reject,121,117
+alura.com.br,Alura,software,116,17,99,62,none seen,116,117
+amazon.com.br,Amazon,stores,72,10,62,42,none seen,72,72
+hostinger.com.br,Hostinger,software,50,41,9,20,accept or reject,50,50
+contaazul.com,Conta Azul,software,43,21,22,20,shown,43,43
+centauro.com.br,Centauro,stores,42,35,7,20,none seen,43,42
+olist.com,Olist,software,42,22,20,21,shown,42,42
+locaweb.com.br,Locaweb,software,39,22,17,22,shown,39,39
+casasbahia.com.br,Casas Bahia,stores,35,23,12,23,none seen,35,45
+nubank.com.br,Nubank,software,35,19,16,21,none seen,35,35
+veja.abril.com.br,Veja,news,27,14,13,15,none seen,27,27
+totvs.com,TOTVS,software,22,10,12,17,none seen,22,22
+mercadolivre.com.br,Mercado Livre,stores,17,9,8,10,shown,17,17
+americanas.com.br,Americanas,stores,14,14,0,10,shown,14,14
+nuvemshop.com.br,Nuvemshop,software,11,11,0,4,shown,11,11
+rocketseat.com.br,Rocketseat,software,9,9,0,10,accept or reject,9,9
+rdstation.com,RD Station,software,7,6,1,9,shown,7,7
+picpay.com,PicPay,software,0,0,0,2,accept or reject,0,0
+tabnews.com.br,TabNews,apart,1,1,0,3,none seen,1,1
+nevue.io,Nevue (ours),ours,0,0,0,0,none seen,0,0
+ifood.com.br,iFood,software,,,,,not counted: the site asked our browser for a human check,,
+magazineluiza.com.br,Magalu,stores,,,,,not counted: we got an error page instead of the store,,
+shopee.com.br,Shopee,stores,,,,,not counted: from the United States it only shows a language choice,,
