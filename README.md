@@ -73,6 +73,8 @@ Without names it takes every site in `sites.json`, in about 20 minutes. Our own 
 
 You will not get exactly our numbers. Pages change, and ads change with every visit.
 
+To watch your own pages, there is a [GitHub Action](https://github.com/nevueweb/cookie-check-action) that counts the cookies on every change to your code.
+
 ## How we counted
 
 - 12 news sites, 12 software sites and 12 stores that most people in the United States know. We left out companies that sell analytics like ours, and changed nothing in the list after we saw the numbers.
