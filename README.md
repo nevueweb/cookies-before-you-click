@@ -8,6 +8,8 @@ How many cookies does a website set before you click anything? On December 29, 2
 
 The same table with more words: [nevue.io/research/cookies-before-you-click](https://nevue.io/research/cookies-before-you-click)
 
+We counted [33 well-known websites in Brazil](brasil.md) on the same day. That page is in Portuguese. The site in the middle had 116.
+
 ![Bar chart of the cookies set by 31 front pages in 25 seconds, with no clicks, on December 29, 2026. AP News had 515, the site in the middle 59, Notion and IKEA 2.](chart.png)
 
 ## The table
@@ -56,6 +58,8 @@ We counted [nevue.io](https://nevue.io) in the same way: 0 cookies, 0 outside do
 | --- | --- |
 | [`data/2026-12-29.csv`](data/2026-12-29.csv) | One line for each site, with both visits, and the five sites that we could not count |
 | [`data/2026-12-29-outside-domains.csv`](data/2026-12-29-outside-domains.csv) | The outside domains that answered on each page |
+| [`data/2026-12-29-brazil.csv`](data/2026-12-29-brazil.csv) | The websites in Brazil, with both visits, and the three that we could not count |
+| [`data/2026-12-29-brazil-outside-domains.csv`](data/2026-12-29-brazil-outside-domains.csv) | The outside domains that answered on those pages |
 | [`count.mjs`](count.mjs) | A short program to count again |
 | [`sites.json`](sites.json) | The list, made before the first count |
 
